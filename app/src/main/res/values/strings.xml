@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Random Quote App</string>
+    <string name="quote_placeholder">\"%1$s\"</string>
+    <string name="author_placeholder">%1$s</string>
+    <string name="new_quote_button_text">New Quote</string>
+    <string name="default_quote">Press the button to get a quote!</string>
+    <string name="default_author">Author</string>
+    <string name="quote_icon">“</string>
+</resources>

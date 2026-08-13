@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Base / Default Colors (to prevent linking errors) -->
+    <color name="bg_start">#F8FAFC</color>
+    <color name="bg_end">#EEF2FF</color>
+    <color name="primary_color">#4F46E5</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="quote_mark_color">#F1F5F9</color>
+
+    <!-- Theme 1: Indigo -->
+    <color name="indigo_start">#F8FAFC</color>
+    <color name="indigo_end">#EEF2FF</color>
+    <color name="indigo_primary">#4F46E5</color>
+
+    <!-- Theme 2: Emerald -->
+    <color name="emerald_start">#F0FDF4</color>
+    <color name="emerald_end">#DCFCE7</color>
+    <color name="emerald_primary">#10B981</color>
+
+    <!-- Theme 3: Rose -->
+    <color name="rose_start">#FFF1F2</color>
+    <color name="rose_end">#FFE4E6</color>
+    <color name="rose_primary">#F43F5E</color>
+
+    <!-- Theme 4: Amber -->
+    <color name="amber_start">#FFFBEB</color>
+    <color name="amber_end">#FEF3C7</color>
+    <color name="amber_primary">#F59E0B</color>
+
+    <!-- Theme 5: Violet -->
+    <color name="violet_start">#F5F3FF</color>
+    <color name="violet_end">#EDE9FE</color>
+    <color name="violet_primary">#8B5CF6</color>
+
+    <!-- Theme 6: Cyan -->
+    <color name="cyan_start">#ECFEFF</color>
+    <color name="cyan_end">#CFFAFE</color>
+    <color name="cyan_primary">#06B6D4</color>
+
+    <!-- Theme 7: Orange -->
+    <color name="orange_start">#FFF7ED</color>
+    <color name="orange_end">#FFEDD5</color>
+    <color name="orange_primary">#F97316</color>
+
+    <!-- Theme 8: Pink -->
+    <color name="pink_start">#FDF2F8</color>
+    <color name="pink_end">#FCE7F3</color>
+    <color name="pink_primary">#EC4899</color>
+
+    <!-- Theme 9: Lime -->
+    <color name="lime_start">#F7FEE7</color>
+    <color name="lime_end">#ECFCCB</color>
+    <color name="lime_primary">#84CC16</color>
+
+    <!-- Theme 10: Teal -->
+    <color name="teal_start">#F0FDFA</color>
+    <color name="teal_end">#CCFBF1</color>
+    <color name="teal_primary">#14B8A6</color>
+</resources>
